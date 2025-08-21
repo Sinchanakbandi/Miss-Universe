@@ -1,0 +1,104 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(135deg, #f8fafc 0%, #e0c3fc 100%);
+    color: #222;
+}
+
+header {
+    background: #fff;
+    padding: 2rem 0 1rem 0;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(160, 120, 255, 0.1);
+}
+
+header h1 {
+    font-size: 2.5rem;
+    color: #7f53ac;
+    margin: 0;
+    letter-spacing: 2px;
+}
+
+header p {
+    color: #555;
+    font-size: 1.2rem;
+    margin-top: 0.5rem;
+}
+
+.hero {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem 1rem;
+    gap: 2rem;
+}
+
+.hero img {
+    max-width: 400px;
+    border-radius: 1.5rem;
+    box-shadow: 0 8px 24px rgba(127, 83, 172, 0.15);
+}
+
+.cta {
+    max-width: 350px;
+    background: #fff;
+    border-radius: 1rem;
+    padding: 2rem;
+    box-shadow: 0 4px 16px rgba(127, 83, 172, 0.08);
+    text-align: center;
+}
+
+.cta h2 {
+    color: #7f53ac;
+    margin-bottom: 0.5rem;
+}
+
+.whatsapp-btn {
+    display: inline-flex;
+    align-items: center;
+    background: #25d366;
+    color: #fff;
+    padding: 0.75rem 1.5rem;
+    border-radius: 2rem;
+    font-weight: bold;
+    font-size: 1.1rem;
+    text-decoration: none;
+    margin-top: 1rem;
+    transition: background 0.2s;
+    box-shadow: 0 2px 8px rgba(37, 211, 102, 0.15);
+}
+
+.whatsapp-btn img {
+    margin-right: 0.5rem;
+}
+
+.whatsapp-btn:hover {
+    background: #128c7e;
+}
+
+.features {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    margin: 3rem 0;
+    flex-wrap: wrap;
+}
+
+.features div {
+    background: #fff;
+    border-radius: 1rem;
+    padding: 1.5rem;
+    box-shadow: 0 2px 8px rgba(127, 83, 172, 0.08);
+    min-width: 220px;
+    text-align: center;
+}
+
+footer {
+    background: #7f53ac;
+    color: #fff;
+    text-align: center;
+    padding: 1rem 0;
+    margin-top: 2rem;
+    border-radius: 1rem 1rem 0 0;
+}
